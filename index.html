@@ -3,54 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FC Nome Squadra - Calcio a 7</title>
+    <title>Sito Squadra Calcio a 7</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/antigravity@latest/dist/antigravity.min.css">
     <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; background-color: #f4f4f4; }
-        header { background: #1a2a6c; color: white; padding: 2rem; text-align: center; border-bottom: 5px solid #fdbb2d; }
-        .container { max-width: 800px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
-        h2 { color: #1a2a6c; border-bottom: 2px solid #eee; padding-bottom: 10px; }
-        .match-card { background: #f9f9f9; padding: 15px; border-left: 5px solid #1a2a6c; margin-bottom: 10px; }
-        .player-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
-        .player { background: #1a2a6c; color: white; padding: 10px; text-align: center; border-radius: 4px; }
-        footer { text-align: center; padding: 20px; font-size: 0.8rem; color: #777; }
+        /* Aggiungiamo solo un tocco di colore personalizzato sopra Antigravity */
+        :root {
+            --ag-primary: #1a2a6c; /* Il colore della tua squadra */
+        }
+        .hero-section { padding: 4rem 0; background: var(--ag-primary); color: white; text-align: center; }
     </style>
 </head>
 <body>
 
-<header>
-    <h1>FC NOME SQUADRA</h1>
-    <p>Campionato Calcio a 7 - Stagione 2024/25</p>
-</header>
+    <header class="hero-section">
+        <h1 class="ag-d1">FC NOME SQUADRA</h1>
+        <p class="ag-lead">Campionato Calcio a 7</p>
+    </header>
 
-<div class="container">
-    <h2>Prossima Partita</h2>
-    <div class="match-card">
-        <strong>FC Nome Squadra vs Avversari Storici</strong><br>
-        Lunedì 21 Aprile - ore 21:00<br>
-        Campo: Centro Sportivo Comunale
-    </div>
+    <main class="ag-container ag-mt-5">
+        <div class="ag-row">
+            <div class="ag-col-md-8">
+                <section class="ag-card ag-p-4 ag-mb-4">
+                    <h2 class="ag-h3">Prossimo Match</h2>
+                    <p><strong>FC Nome Squadra vs Avversari</strong></p>
+                    <span class="ag-badge ag-badge-primary">Lunedì ore 21:00</span>
+                </section>
 
-    <h2>La Rosa</h2>
-    <div class="player-list">
-        <div class="player">🧤 Portiere</div>
-        <div class="player">🛡️ Difensore 1</div>
-        <div class="player">🛡️ Difensore 2</div>
-        <div class="player">🎯 Centrocampista</div>
-        <div class="player">🎯 Centrocampista</div>
-        <div class="player">⚽ Attaccante</div>
-        <div class="player">⚽ Attaccante</div>
-    </div>
+                <section class="ag-card ag-p-4">
+                    <h2 class="ag-h3">Risultati Recenti</h2>
+                    <table class="ag-table">
+                        <thead>
+                            <tr>
+                                <th>Avversario</th>
+                                <th>Risultato</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Real Madrid de noiartri</td>
+                                <td class="ag-text-success">3 - 1</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+            </div>
 
-    <h2>Ultimi Risultati</h2>
-    <ul>
-        <li>Vittoria 4 - 2 (Marcatori: Bomber Rossi x2)</li>
-        <li>Pareggio 1 - 1</li>
-    </ul>
-</div>
+            <div class="ag-col-md-4">
+                <div class="ag-card ag-p-3">
+                    <h2 class="ag-h4">I Convocati</h2>
+                    <ul class="ag-list-group">
+                        <li class="ag-list-item">🧤 Portiere</li>
+                        <li class="ag-list-item">🛡️ Difensore Centrale</li>
+                        <li class="ag-list-item">🎯 Regista</li>
+                        <li class="ag-list-item">⚽ Bomber</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
 
-<footer>
-    <p>&copy; 2026 FC Nome Squadra - Gestito con Antigravity & GitHub</p>
-</footer>
+    <footer class="ag-text-center ag-mt-5 ag-p-4 ag-text-muted">
+        Creato con Antigravity Framework
+    </footer>
 
 </body>
 </html>
